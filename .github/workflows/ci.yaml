@@ -27,7 +27,7 @@ jobs:
         uses: docker/metadata-action@v6
         id: meta
         with:
-          images: quay.io/<QUAY_USERNAME>/alm-workshop
+          images: quay.io/lukaherroelenae/alm-workshop
 
       - name: Build and push Docker image
         uses: docker/build-push-action@v7
